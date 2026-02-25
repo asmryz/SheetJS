@@ -1,0 +1,921 @@
+{
+  "Plan": [
+    {
+      "SNo": 1,
+      "Heads": "Assign. 1",
+      "Total": 10,
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": null,
+      "CLO4": null,
+      "__EMPTY": 10
+    },
+    {
+      "SNo": 2,
+      "Heads": "Final ",
+      "Total": 40,
+      "CLO1": 10,
+      "CLO2": 10,
+      "CLO3": 10,
+      "CLO4": 10,
+      "__EMPTY": 40
+    },
+    {
+      "SNo": 3,
+      "Heads": "Mid Term ",
+      "Total": 20,
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 5,
+      "CLO4": 5,
+      "__EMPTY": 20
+    },
+    {
+      "SNo": 4,
+      "Heads": "Project",
+      "Total": 20,
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 5,
+      "CLO4": 5,
+      "__EMPTY": 20
+    },
+    {
+      "SNo": 5,
+      "Heads": "CP",
+      "Total": 5,
+      "CLO1": null,
+      "CLO2": null,
+      "CLO3": 2,
+      "CLO4": 3,
+      "__EMPTY": 5
+    },
+    {
+      "SNo": 6,
+      "Heads": "Pres.",
+      "Total": 5,
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 2,
+      "__EMPTY": 5
+    }
+  ],
+  "Recap": [
+    {
+      "SNo": null,
+      "Name": null,
+      "Reg.No": "",
+      "Assign. 1": "Max: 10",
+      "Final": "Max: 40",
+      "Mid Term": "Max: 20",
+      "Project": "Max: 20",
+      "CP": "Max: 5",
+      "Pres.": "Max: 5",
+      "Total": null,
+      "Grade": null,
+      "GPA": null
+    },
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "Assign. 1": 9,
+      "Final": 37.5,
+      "Mid Term": 14,
+      "Project": 19,
+      "CP": 4,
+      "Pres.": 4,
+      "Total": 87.5,
+      "Grade": "A",
+      "GPA": 0
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "Assign. 1": 8,
+      "Final": 35.5,
+      "Mid Term": 13,
+      "Project": 18,
+      "CP": 4,
+      "Pres.": 4,
+      "Total": 82.5,
+      "Grade": "A-",
+      "GPA": 0
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "Assign. 1": 7,
+      "Final": 33.5,
+      "Mid Term": 12,
+      "Project": 17,
+      "CP": 4,
+      "Pres.": 4.5,
+      "Total": 78,
+      "Grade": "B+",
+      "GPA": 0
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "Assign. 1": 7,
+      "Final": 28.3,
+      "Mid Term": 11,
+      "Project": 15,
+      "CP": 3,
+      "Pres.": 4.5,
+      "Total": 68.8,
+      "Grade": "B-",
+      "GPA": 0
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "Assign. 1": 7,
+      "Final": 30,
+      "Mid Term": 11,
+      "Project": 15,
+      "CP": 3,
+      "Pres.": 4.5,
+      "Total": 70.5,
+      "Grade": "B",
+      "GPA": 0
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "Assign. 1": 8,
+      "Final": 34.5,
+      "Mid Term": 12,
+      "Project": 18,
+      "CP": 3,
+      "Pres.": 4,
+      "Total": 79.5,
+      "Grade": "B+",
+      "GPA": 0
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "Assign. 1": 9,
+      "Final": 32,
+      "Mid Term": 11,
+      "Project": 16,
+      "CP": 3,
+      "Pres.": 4.5,
+      "Total": 75.5,
+      "Grade": "B+",
+      "GPA": 0
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "Assign. 1": 9,
+      "Final": 31,
+      "Mid Term": 11,
+      "Project": 16,
+      "CP": 3,
+      "Pres.": 4,
+      "Total": 74,
+      "Grade": "B",
+      "GPA": 0
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "Assign. 1": 8,
+      "Final": 34.5,
+      "Mid Term": 12,
+      "Project": 18,
+      "CP": 3,
+      "Pres.": 4,
+      "Total": 79.5,
+      "Grade": "B+",
+      "GPA": 0
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "Assign. 1": 9,
+      "Final": 32.5,
+      "Mid Term": 12,
+      "Project": 17,
+      "CP": 4,
+      "Pres.": 4.5,
+      "Total": 79,
+      "Grade": "B+",
+      "GPA": 0
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "Assign. 1": 7,
+      "Final": 35.5,
+      "Mid Term": 13,
+      "Project": 18,
+      "CP": 4,
+      "Pres.": 4.5,
+      "Total": 82,
+      "Grade": "A-",
+      "GPA": 0
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "Assign. 1": 8,
+      "Final": 36,
+      "Mid Term": 13,
+      "Project": 18,
+      "CP": 3,
+      "Pres.": 4,
+      "Total": 82,
+      "Grade": "A-",
+      "GPA": 0
+    }
+  ],
+  "Final": [
+    {
+      "SNo": null,
+      "Name": null,
+      "Reg.No": "",
+      "CLO1": 1,
+      "CLO2": 2,
+      "CLO3": 3,
+      "CLO4": 4,
+      "CLO1_1": 5,
+      "CLO2_1": 6,
+      "CLO3_1": 7,
+      "CLO4_1": 8
+    },
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "CLO1": 5,
+      "CLO2": 4.5,
+      "CLO3": 5,
+      "CLO4": 4,
+      "CLO1_1": 5,
+      "CLO2_1": 5,
+      "CLO3_1": 5,
+      "CLO4_1": 4
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 3.5,
+      "CLO4": 4,
+      "CLO1_1": 5,
+      "CLO2_1": 3,
+      "CLO3_1": 5,
+      "CLO4_1": 2
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 5,
+      "CLO4": 3.5,
+      "CLO1_1": 4,
+      "CLO2_1": 3,
+      "CLO3_1": 5,
+      "CLO4_1": 3
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "CLO1": 2.5,
+      "CLO2": 3,
+      "CLO3": 2,
+      "CLO4": 3.5,
+      "CLO1_1": 5,
+      "CLO2_1": 4,
+      "CLO3_1": 5,
+      "CLO4_1": 3.5
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 4,
+      "CLO4": 4,
+      "CLO1_1": 4,
+      "CLO2_1": 3,
+      "CLO3_1": 5,
+      "CLO4_1": 2
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "CLO1": 4.5,
+      "CLO2": 5,
+      "CLO3": 4,
+      "CLO4": 5,
+      "CLO1_1": 3,
+      "CLO2_1": 5,
+      "CLO3_1": 5,
+      "CLO4_1": 3
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 3,
+      "CLO4": 2,
+      "CLO1_1": 5,
+      "CLO2_1": 4,
+      "CLO3_1": 5,
+      "CLO4_1": 3
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 3.5,
+      "CLO4": 4,
+      "CLO1_1": 3.5,
+      "CLO2_1": 3.5,
+      "CLO3_1": 5,
+      "CLO4_1": 3.5
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 5,
+      "CLO4": 4,
+      "CLO1_1": 4,
+      "CLO2_1": 3.5,
+      "CLO3_1": 5,
+      "CLO4_1": 3
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 3.5,
+      "CLO4": 4,
+      "CLO1_1": 5,
+      "CLO2_1": 5,
+      "CLO3_1": 4,
+      "CLO4_1": 5
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 4,
+      "CLO4": 5,
+      "CLO1_1": 4,
+      "CLO2_1": 4.5,
+      "CLO3_1": 5,
+      "CLO4_1": 3
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "CLO1": 5,
+      "CLO2": 4.5,
+      "CLO3": 4,
+      "CLO4": 4.5,
+      "CLO1_1": 4,
+      "CLO2_1": 4,
+      "CLO3_1": 5,
+      "CLO4_1": 5
+    }
+  ],
+  "Assign. 1": [
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "CLO1": 4,
+      "CLO2": 5
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "CLO1": 4,
+      "CLO2": 4
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "CLO1": 3,
+      "CLO2": 4
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "CLO1": 3,
+      "CLO2": 4
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "CLO1": 3,
+      "CLO2": 4
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "CLO1": 4,
+      "CLO2": 4
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "CLO1": 5,
+      "CLO2": 4
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "CLO1": 4,
+      "CLO2": 5
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "CLO1": 4,
+      "CLO2": 4
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "CLO1": 5,
+      "CLO2": 4
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "CLO1": 4,
+      "CLO2": 3
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "CLO1": 4,
+      "CLO2": 4
+    }
+  ],
+  "Mid Term": [
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "CLO1": 4,
+      "CLO2": 3,
+      "CLO3": 3,
+      "CLO4": 4
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "CLO1": 3,
+      "CLO2": 3,
+      "CLO3": 2,
+      "CLO4": 5
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "CLO1": 3,
+      "CLO2": 3,
+      "CLO3": 3,
+      "CLO4": 3
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "CLO1": 3,
+      "CLO2": 3,
+      "CLO3": 3,
+      "CLO4": 2
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "CLO1": 3,
+      "CLO2": 3,
+      "CLO3": 2,
+      "CLO4": 3
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "CLO1": 4,
+      "CLO2": 2,
+      "CLO3": 2,
+      "CLO4": 4
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "CLO1": 4,
+      "CLO2": 3,
+      "CLO3": 2,
+      "CLO4": 2
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "CLO1": 4,
+      "CLO2": 2,
+      "CLO3": 2,
+      "CLO4": 3
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "CLO1": 2,
+      "CLO2": 4,
+      "CLO3": 3,
+      "CLO4": 3
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "CLO1": 3,
+      "CLO2": 3,
+      "CLO3": 3,
+      "CLO4": 3
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 3,
+      "CLO4": 2
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "CLO1": 3,
+      "CLO2": 4,
+      "CLO3": 2,
+      "CLO4": 4
+    }
+  ],
+  "Project": [
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 5,
+      "CLO4": 4
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "CLO1": 5,
+      "CLO2": 4,
+      "CLO3": 5,
+      "CLO4": 4
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 3,
+      "CLO4": 4
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 4,
+      "CLO4": 3
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 3,
+      "CLO4": 4
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 4,
+      "CLO4": 4
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 4,
+      "CLO4": 4
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 5,
+      "CLO4": 3
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 4,
+      "CLO4": 4
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "CLO1": 4,
+      "CLO2": 4,
+      "CLO3": 4,
+      "CLO4": 5
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "CLO1": 5,
+      "CLO2": 5,
+      "CLO3": 4,
+      "CLO4": 4
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "CLO1": 5,
+      "CLO2": 4,
+      "CLO3": 5,
+      "CLO4": 4
+    }
+  ],
+  "CP": [
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "CLO3": 2,
+      "CLO4": 2
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "CLO3": 2,
+      "CLO4": 2
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "CLO3": 2,
+      "CLO4": 2
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "CLO3": 1,
+      "CLO4": 2
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "CLO3": 1,
+      "CLO4": 2
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "CLO3": 2,
+      "CLO4": 1
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "CLO3": 1,
+      "CLO4": 2
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "CLO3": 1,
+      "CLO4": 2
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "CLO3": 1,
+      "CLO4": 2
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "CLO3": 2,
+      "CLO4": 2
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "CLO3": 2,
+      "CLO4": 2
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "CLO3": 1,
+      "CLO4": 2
+    }
+  ],
+  "Pres.": [
+    {
+      "SNo": 1,
+      "Name": "Ali Ahmed",
+      "Reg.No": "2112103",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 0.5,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 2,
+      "Name": "Abdul Rauf",
+      "Reg.No": "2112135",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1
+    },
+    {
+      "SNo": 3,
+      "Name": "Aneesh",
+      "Reg.No": "2112137",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 4,
+      "Name": "Dilawar Khan",
+      "Reg.No": "2112138",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 5,
+      "Name": "Gulfam Ali",
+      "Reg.No": "2112140",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 6,
+      "Name": "Hammad Hussain",
+      "Reg.No": "2112142",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 0.5,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 7,
+      "Name": "Mohammad Muzamil Soomro",
+      "Reg.No": "2112144",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 8,
+      "Name": "Muhammad Afzal Qureshi",
+      "Reg.No": "2112147",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1
+    },
+    {
+      "SNo": 9,
+      "Name": "Shah Zaib",
+      "Reg.No": "2112148",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1
+    },
+    {
+      "SNo": 10,
+      "Name": "Shahbazi",
+      "Reg.No": "2112149",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 11,
+      "Name": "Ubedullah",
+      "Reg.No": "2112151",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1.5
+    },
+    {
+      "SNo": 12,
+      "Name": "Urvesha Haryani",
+      "Reg.No": "2112152",
+      "CLO1": 1,
+      "CLO2": 1,
+      "CLO3": 1,
+      "CLO4": 1
+    }
+  ]
+}

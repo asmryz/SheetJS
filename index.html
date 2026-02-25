@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="file" id="file" />
+    <pre id="output"></pre>
+    <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+
+    <script>
+      document.getElementById("file").addEventListener("change", (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const output = document.getElementById("output");
+
+        const reader = new FileReader();
+
+        reader.onload = (evt) => {
+          const data = new Uint8Array(evt.target.result);
+          const workbook = XLSX.read(data, { type: "array" });
+          const allSheets = workbook.SheetNames.reduce((result, sheetName) => {
+            const sheet = workbook.Sheets[sheetName];
+            const rows = XLSX.utils.sheet_to_json(sheet, { defval: null });
+            result[sheetName] = rows.map((row) => {
+              return Object.fromEntries(
+                Object.entries(row).map(([key, value]) => {
+                  const trimmedKey = key.trim();
+                  if (trimmedKey === "Reg.No") {
+                    return [trimmedKey, value == null ? "" : String(value)];
+                  }
+                  return [trimmedKey, value];
+                })
+              );
+            });
+            return result;
+          }, {});
+
+          console.log(allSheets);
+          output.textContent = JSON.stringify(allSheets, null, 2);
+        };
+
+        reader.readAsArrayBuffer(file);
+      });
+    </script>
+  </body>
+</html>
